@@ -1,0 +1,27 @@
+{
+  "name": "spk-nurul-fikri-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "test": "node --test",
+    "admin:create": "node scripts/create-admin.js",
+    "lint": "node --check src/app.js && node --check src/config.js && node --check src/database.js && node --check src/database/transaction.js && node --check src/error-handler.js && node --check src/errors.js && node --check src/server.js && node --check src/auth/token-service.js && node --check src/auth/auth-middleware.js && node --check src/http/pagination.js && node --check src/repositories/teacher.repository.js && node --check src/repositories/criteria.repository.js && node --check src/repositories/assessment.repository.js && node --check src/repositories/decision.repository.js && node --check src/services/saw.service.js && node --check src/routes/auth.routes.js && node --check src/routes/teachers.routes.js && node --check src/routes/criteria.routes.js && node --check src/routes/assessments.routes.js && node --check src/routes/analysis.routes.js && node --check scripts/migrate.js && node --check scripts/seed.js && node --check scripts/create-admin.js && node --check test/health.test.js && node --check test/auth.test.js && node --check test/master-data.test.js && node --check test/assessment.test.js && node --check test/saw.test.js && node --check test/cors.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "jose": "^6.1.0",
+    "mysql2": "^3.14.0"
+  }
+}
